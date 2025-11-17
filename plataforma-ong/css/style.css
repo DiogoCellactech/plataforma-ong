@@ -188,5 +188,17 @@ button:active, input[type="submit"]:active {
     
     .container {
         padding: 0 var(--spacing-1); 
-    }
+    }/* ... [1. DESIGN SYSTEM: Variáveis CSS] ... */
+/* ... [2. RESET BÁSICO e Ajuste de Imagens] ... */
+/* ... [3. LAYOUT PRINCIPAL (CSS GRID)] ... */
+/* ... [4. CABEÇALHO E NAVEGAÇÃO (FLEXBOX)] ... */
+/* ... [5. COMPONENTES: BOTÕES] ... */
+/* ... [6. RESPONSIVIDADE (Media Queries para Mobile)] ... */
+
+/* ------------------------------------------------------------------- */
+/* 7. ACESSIBILIDADE: MODO ESCURO (WCAG) <-- COLOQUE AQUI! */
+/* ------------------------------------------------------------------- */
+@media (prefers-color-scheme: dark) {
+    /* ... código do modo escuro ... */
+}
 }
